@@ -31,4 +31,5 @@ SELECT SaleDate, Amount, Boxes, Weekday(SaleDate) AS 'Day of Week'
 FROM Sales
 WHERE weekday(SaleDate) = 4;
 
-
+SELECT * FROM people
+WHERE team IN ('Delish', 'Jucies');
