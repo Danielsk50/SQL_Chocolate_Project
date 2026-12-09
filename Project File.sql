@@ -33,3 +33,26 @@ WHERE weekday(SaleDate) = 4;
 
 SELECT * FROM people
 WHERE team IN ('Delish', 'Jucies');
+
+SELECT * FROM people
+WHERE salesperson LIKE 'B%';
+
+SELECT * FROM people
+WHERE salesperson LIKE '%B%';
+
+SELECT SaleDate, Amount,
+	CASE 
+		WHEN amount < 1000 THEN 'Under 1k'
+		WHEN amount < 5000 THEN 'Under 5k'
+		 WHEN amount < 10000 THEN 'Under 10k'
+		ELSE '10k or more'
+		END as 'Amount Category'
+FROM sales;
+
+SELECT s.saleDate, s.amount, p.Salesperson, s.SPID, p.SPID
+FROM sales s
+JOIN people p ON p.SPID = s.PID;
+
+SELECT s.saleDate, s.amount, pr.product
+FROM sales s
+LEFT JOIN products pr ON pr.pid = s.pid
