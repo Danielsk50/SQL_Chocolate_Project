@@ -7,7 +7,17 @@ WHERE amount > 2000 AND Boxes < 100;
 SELECT s.saleDate, s.amount, p.Salesperson, s.SPID, p.SPID
 FROM sales s
 JOIN people p ON p.SPID = s.SPID
-WHERE s.SaleDate >= '2022-01-01' AND s.SaleDate < '2022-02-01'
+WHERE s.SaleDate >= '2022-01-01' AND s.SaleDate < '2022-02-01';
+
+-- Homework Q3
+SELECT pr.product, sum(s.boxes) 
+FROM sales s
+JOIN products pr ON s.pid = pr.pid
+WHERE pr.product IN ('Milk Bars', 'Eclairs')
+GROUP BY pr.Product 
 ;
+
+
+
 
 
