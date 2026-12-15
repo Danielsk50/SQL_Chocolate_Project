@@ -17,7 +17,17 @@ WHERE pr.product IN ('Milk Bars', 'Eclairs')
 GROUP BY pr.Product 
 ;
 
+-- Homework Q4
+SELECT pr.product, sum(s.Boxes) as 'Total Boxes'
+FROM sales s
+JOIN products pr ON s.pid = pr.pid
+WHERE pr.product IN ('Milk Bars', 'Eclairs')
+AND SaleDate BETWEEN '2022-02-01' AND '2022-02-07'
+GROUP BY pr.Product;
 
+SELECT pr.products, s.boxes, s.SaleDate
+FROM sales s
+JOIN products pr ON s.pid = p.pid
 
 
 
