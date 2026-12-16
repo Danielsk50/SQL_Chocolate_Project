@@ -25,9 +25,10 @@ WHERE pr.product IN ('Milk Bars', 'Eclairs')
 AND SaleDate BETWEEN '2022-02-01' AND '2022-02-07'
 GROUP BY pr.Product;
 
-SELECT pr.products, s.boxes, s.SaleDate
+-- Homework 5
+SELECT s.customers, s.boxes, s.saledate
 FROM sales s
-JOIN products pr ON s.pid = p.pid
+WHERE s.Customers < 100 AND  s.boxes < 100 AND weekday(SaleDate) =3;
 
 
 
