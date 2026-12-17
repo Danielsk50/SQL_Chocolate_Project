@@ -28,7 +28,15 @@ GROUP BY pr.Product;
 -- Homework 5
 SELECT s.customers, s.boxes, s.saledate
 FROM sales s
-WHERE s.Customers < 100 AND  s.boxes < 100 AND weekday(SaleDate) =3;
+WHERE s.Customers < 100 AND  s.boxes < 100 AND weekday(SaleDate) =2; 
+
+
+-- Homework Q1H
+SELECT p.Salesperson, s.saledate, s.boxes
+FROM sales s
+
+
+
 
 
 
