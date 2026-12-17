@@ -32,8 +32,11 @@ WHERE s.Customers < 100 AND  s.boxes < 100 AND weekday(SaleDate) =2;
 
 
 -- Homework Q1H
-SELECT p.Salesperson, s.saledate, s.boxes
+SELECT DISTINCT p.Salesperson
 FROM sales s
+JOIN people p ON p.SPID = s.SPID
+WHERE s.saledate BETWEEN '2022-01-01' AND '2022-01-07';
+
 
 
 
