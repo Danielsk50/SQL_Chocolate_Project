@@ -37,15 +37,21 @@ FROM sales s
 JOIN people p ON p.SPID = s.SPID
 WHERE s.saledate BETWEEN '2022-01-01' AND '2022-01-07';
 
--- Home Q2H
+-- Homework Q2H
 SELECT p.Salesperson
 FROM people p
--- JOIN sales s ON p.SPID = s.SPID
 WHERE p.Salesperson NOT IN (SELECT DISTINCT p.Salesperson
 FROM sales s
 JOIN people p ON p.SPID = s.SPID
 WHERE s.saledate BETWEEN '2022-01-01' AND '2022-01-07'
 );
+
+-- Homework Q3H
+SELECT YEAR(SaleDate), MONTH(Saledate), COUNT(*)
+FROM sales
+WHERE boxes > 1000
+GROUP BY MONTH(Saledate),YEAR(SaleDate);
+
 
 
 
