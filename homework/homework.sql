@@ -37,6 +37,17 @@ FROM sales s
 JOIN people p ON p.SPID = s.SPID
 WHERE s.saledate BETWEEN '2022-01-01' AND '2022-01-07';
 
+-- Home Q2H
+SELECT p.Salesperson
+FROM people p
+-- JOIN sales s ON p.SPID = s.SPID
+WHERE p.Salesperson NOT IN (SELECT DISTINCT p.Salesperson
+FROM sales s
+JOIN people p ON p.SPID = s.SPID
+WHERE s.saledate BETWEEN '2022-01-01' AND '2022-01-07'
+);
+
+
 
 
 
