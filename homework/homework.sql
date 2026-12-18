@@ -52,6 +52,17 @@ FROM sales
 WHERE boxes > 1000
 GROUP BY MONTH(Saledate),YEAR(SaleDate);
 
+-- Homework Q4H
+SELECT YEAR(SaleDate), MONTH(Saledate), COUNT(*)
+FROM sales s
+JOIN geo g ON s.geoid = g.geoid
+JOIN products p ON p.pid = s.pid
+WHERE s.boxes >= 1 AND g.geo = 'New Zealand' AND p.product = 'After Nines'
+GROUP BY MONTH(Saledate),YEAR(SaleDate);
+
+-- Homework Q5H
+
+
 
 
 
