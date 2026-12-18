@@ -60,7 +60,14 @@ JOIN products p ON p.pid = s.pid
 WHERE s.boxes >= 1 AND g.geo = 'New Zealand' AND p.product = 'After Nines'
 GROUP BY MONTH(Saledate),YEAR(SaleDate);
 
+
 -- Homework Q5H
+SELECT g.geo, sum(s.boxes)
+FROM sales s
+JOIN geo g ON s.geoid = g.geoid
+WHERE g.geo = 'India' OR g.geo ='Australia' 
+GROUP BY g.geo
+-- ORDER BY  MONTH(Saledate), YEAR(SaleDate);
 
 
 
