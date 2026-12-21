@@ -20,8 +20,7 @@ Source: chandoo.org
 - `/analysis` – my own business questions and findings (in progress)
 
 ## Key findings
-In the first question I found how many shipments went to India each moth that was over 500.
-Also, found which 5 products bring the most revenue.
+
 
 
 ## Status
