@@ -20,7 +20,8 @@ Source: chandoo.org
 - `/analysis` – my own business questions and findings (in progress)
 
 ## Key findings
-(In progress. Will be added as analysis is completed.)
+
+
 
 ## Status
 In progress
